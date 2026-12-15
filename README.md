@@ -58,3 +58,5 @@ Quitting the app, or unplugging the dongle, removes both outputs and moves strea
 
 The HID protocol comes from [HeadsetControl](https://github.com/Sapd/HeadsetControl).
 The ChatMix approach is inspired by [Linux-Arctis-Manager](https://github.com/elegos/Linux-Arctis-Manager).
+
+**VIBE-CODED with Claude Code. Software quality and security may be insufficient depending on your use case.**
