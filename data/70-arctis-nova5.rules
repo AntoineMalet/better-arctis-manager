@@ -1,0 +1,4 @@
+# SteelSeries Arctis Nova 5 / 5X wireless base station: let the logged-in user talk to it.
+# Must sort before 73-seat-late.rules for TAG+="uaccess" to take effect.
+KERNEL=="hidraw*", SUBSYSTEM=="hidraw", ATTRS{idVendor}=="1038", ATTRS{idProduct}=="2232", TAG+="uaccess"
+KERNEL=="hidraw*", SUBSYSTEM=="hidraw", ATTRS{idVendor}=="1038", ATTRS{idProduct}=="2253", TAG+="uaccess"

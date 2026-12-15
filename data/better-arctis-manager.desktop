@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Better Arctis Manager
+Comment=ChatMix, battery, sidetone and EQ for the Arctis Nova 5
+Exec=better-arctis-manager
+Icon=audio-headset
+Categories=AudioVideo;Audio;Settings;
+Keywords=headset;steelseries;arctis;chatmix;
